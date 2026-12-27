@@ -23,7 +23,7 @@ builder.Services
                     args.Outcome.Exception is HttpRequestException ||
                     args.Outcome.Result?.StatusCode == HttpStatusCode.RequestTimeout ||
                     args.Outcome.Result?.StatusCode == HttpStatusCode.TooManyRequests ||
-                    args.Outcome.Result?.StatusCode == HttpStatusCode.BadRequest ||
+                    args.Outcome.Exception is TimeoutException ||
                     args.Outcome.Exception is HttpRequestException ||
                     (int?)args.Outcome.Result?.StatusCode >= 500
                 )

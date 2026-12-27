@@ -50,16 +50,10 @@ async Task<int> GetInventoryAsync(int productId)
 
     await Task.Delay(100);
 
-    if (connectionAttempts <= 1)
+    if (connectionAttempts <= 2)
     {
         throw new TimeoutException(
             "Temporary database connection timeout.");
-    }
-
-    if (connectionAttempts == 2)
-    {
-        throw new InvalidOperationException(
-            "Unexpected inventory processing error.");
     }
 
     return 50;
