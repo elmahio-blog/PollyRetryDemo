@@ -27,15 +27,6 @@ builder.Services
                     args.Outcome.Exception is HttpRequestException ||
                     (int?)args.Outcome.Result?.StatusCode >= 500
                 )
-            /*ShouldHandle = new PredicateBuilder<HttpResponseMessage>()
-                .Handle<HttpRequestException>()
-                .Handle<TimeoutException>()
-                .HandleResult(res=>
-                        res.StatusCode == HttpStatusCode.RequestTimeout 
-                        || res.StatusCode ==  HttpStatusCode.ServiceUnavailable
-                        || res.StatusCode == HttpStatusCode.GatewayTimeout
-                        || res.StatusCode == HttpStatusCode.BadRequest
-                    )*/
         });
     });
 

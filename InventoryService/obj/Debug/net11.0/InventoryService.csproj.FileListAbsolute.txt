@@ -44,3 +44,4 @@ D:\Elmah.io\PollyRetryDemo\InventoryService\obj\Debug\net11.0\refint\InventorySe
 D:\Elmah.io\PollyRetryDemo\InventoryService\obj\Debug\net11.0\InventoryService.pdb
 D:\Elmah.io\PollyRetryDemo\InventoryService\obj\Debug\net11.0\InventoryService.genruntimeconfig.cache
 D:\Elmah.io\PollyRetryDemo\InventoryService\obj\Debug\net11.0\ref\InventoryService.dll
+D:\Elmah.io\PollyRetryDemo\InventoryService\obj\Debug\net11.0\InventoryService.sourcelink.json

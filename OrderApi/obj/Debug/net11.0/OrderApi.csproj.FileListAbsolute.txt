@@ -57,3 +57,4 @@ D:\Elmah.io\PollyRetryDemo\OrderApi\obj\Debug\net11.0\refint\OrderApi.dll
 D:\Elmah.io\PollyRetryDemo\OrderApi\obj\Debug\net11.0\OrderApi.pdb
 D:\Elmah.io\PollyRetryDemo\OrderApi\obj\Debug\net11.0\OrderApi.genruntimeconfig.cache
 D:\Elmah.io\PollyRetryDemo\OrderApi\obj\Debug\net11.0\ref\OrderApi.dll
+D:\Elmah.io\PollyRetryDemo\OrderApi\obj\Debug\net11.0\OrderApi.sourcelink.json
