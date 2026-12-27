@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "dyA8EowTuHI=",
+  "success": true,
+  "projectFilePath": "D:\\Elmah.io\\PollyRetryDemo\\InventoryService\\InventoryService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

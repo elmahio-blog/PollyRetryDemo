@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "uijgtM/7ois=",
+  "success": true,
+  "projectFilePath": "D:\\Elmah.io\\PollyRetryDemo\\OrderApi\\OrderApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\11.1.0\\microsoft.extensions.ambientmetadata.application.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\11.1.0\\microsoft.extensions.compliance.abstractions.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.compliance.redaction\\11.1.0\\microsoft.extensions.compliance.redaction.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.dependencyinjection.autoactivation\\11.1.0\\microsoft.extensions.dependencyinjection.autoactivation.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.diagnostics.exceptionsummarization\\11.1.0\\microsoft.extensions.diagnostics.exceptionsummarization.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.http.diagnostics\\11.1.0\\microsoft.extensions.http.diagnostics.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.http.resilience\\11.1.0\\microsoft.extensions.http.resilience.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.resilience\\11.1.0\\microsoft.extensions.resilience.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.telemetry\\11.1.0\\microsoft.extensions.telemetry.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.telemetry.abstractions\\11.1.0\\microsoft.extensions.telemetry.abstractions.11.1.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\polly.core\\8.7.0\\polly.core.8.7.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\polly.extensions\\8.7.0\\polly.extensions.8.7.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\polly.ratelimiting\\8.7.0\\polly.ratelimiting.8.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}
